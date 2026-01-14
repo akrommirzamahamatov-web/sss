@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 5s;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+header{
+    background-color: rgb(189, 123, 23);
+    color: white;
+    padding: 10px 0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.list{
+    display: flex;
+    align-items: center;
+    gap: 140px;
+}
+
+.img{
+    width: 80px;
+    height: auto;
+}
+
+
+.list__links{
+    margin: auto;
+    padding: 10px 15px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.list__link{
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+
+}
+
+@media (max-width: 768px) {
+  .list {
+    gap: 17px;          
+  }
+
+  .list__link {
+    font-size: 14px;   
+  }
+
+  .list__links {
+    font-size: 14px;   
+    gap: 4px;           
+  }
+}
+
+.container {
+    display: flex;              
+    justify-content: center;     
+    flex-wrap: wrap;           
+}
+
+.banner {
+    width: 100px;                
+    height: auto;                
+    margin: 0 40px;            
+}
+
+
+section{
+    background-color: rgb(100, 67, 16);
+    color: white;
+    padding: 10px 0;
+}
+
+.menu {
+    padding: 40px 0;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+}
+
+.card1 {
+    background-color: #5a2d1a; 
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    color: white;
+    margin-top: 20px;
+}
+
+.card1 img {
+    width: 100%;
+    height: 200px;        
+    object-fit: cover;     
+    border-radius: 8px;
+    display: block;
+}
+
+.card1 h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.card1 p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.card1 span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd700; 
+    transition: .5s;
+}
+
+.card1 span:hover {
+    color: #ffffff; 
+}
+
+
+.menu_title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.card1 {
+    transition: 0.3s ease;
+}
+
+.card1:hover {
+    transform: translateY(-10px); /
+}
+
+
+@media (max-width: 430px) {
+
+    /* HEADER */
+    .navbar {
+        justify-content: center;
+    }
+
+    .list {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .img {
+        width: 55px;
+    }
+
+    .list__link,
+    .list__links {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+
+    /* BANNER */
+    section .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        width: 85px;
+        margin: 8px;
+    }
+
+    /* MENU */
+    .menu__title {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .card1 {
+        width: 100%;
+        max-width: 340px;
+        padding: 16px;
+    }
+
+    .card1 img {
+        height: 180px;
+    }
+
+    .card1 h3 {
+        font-size: 18px;
+    }
+
+    .card1 p {
+        font-size: 13px;
+    }
+
+    .card1 span {
+        font-size: 18px;
+    }
+}
+
+
+.contact {
+    background-color: rgb(100, 67, 16);
+    padding: 60px 0;
+    color: white;
+}
+
+.cons {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* CONTACT CONTENT */
+.collcentr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* LEFT SIDE — NUMBERS */
+.collcentr span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+    width: 300px;
+    background-color: #5a2d1a;
+}
+
+/* RIGHT SIDE — MAP */
+.collcentr iframe {
+    width: 600px;
+    height: 450px;
+    border: 3px solid white;
+    border-radius: 12px;
+}
